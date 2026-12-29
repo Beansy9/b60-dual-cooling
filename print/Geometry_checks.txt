@@ -1,0 +1,23 @@
+R7 geometry only. Millimetres. Each 3MF component passed lib3mf validity and manifold orientation tests. Nominal volumes are solid-equivalent. No slicing, airflow or physical qualification.
+
+ASA 1 port7        768 triangles   [32.  46.   2.4] mm   1.956 cm3
+ASA 2 R710       11550 triangles   [120.  135.8 134. ] mm   167.085 cm3
+ASA 3 R711       11608 triangles   [120.  135.8 134. ] mm   164.337 cm3
+ASA 4 keeper      3680 triangles   [ 35.1 103.6   3. ] mm   3.595 cm3
+ASA 4 keeper      3680 triangles   [ 35.1 103.6   3. ] mm   3.595 cm3
+ASA 5 R5_18       2034 triangles   [120.  120.    2.4] mm   9.558 cm3
+ASA 6 R5_20       1984 triangles   [120.  120.    2.4] mm   9.557 cm3
+ASA 7 R5_12       1560 triangles   [180.509 180.509   6.   ] mm   15.388 cm3
+ASA 8 R5_13       1560 triangles   [180.509 180.509   6.   ] mm   15.388 cm3
+ASA 9 R5_14       1644 triangles   [ 36. 164.  12.] mm   62.953 cm3
+ASA 9 R5_15       1644 triangles   [ 36. 164.  12.] mm   62.953 cm3
+ASA 10 R5_16        768 triangles   [168.  113.5  14. ] mm   46.786 cm3
+ASA 10 R5_17        768 triangles   [168.  113.5  14. ] mm   46.786 cm3
+ASA 11 R7fit10    10022 triangles   [ 76.014 127.8    80.   ] mm   99.551 cm3
+ASA 12 R7fit11    10166 triangles   [ 76.014 127.8    80.   ] mm   97.798 cm3
+TPU 1 plug10      2512 triangles   [26.  39.   6.2] mm   1.928 cm3
+TPU 1 plug12      2508 triangles   [26.  39.   6.2] mm   1.896 cm3
+TPU 1 plug14      2508 triangles   [26.  39.   6.2] mm   1.858 cm3
+TPU 2 seal1       4204 triangles   [ 35.1 103.6   0.6] mm   1.030 cm3
+TPU 2 seal2       4360 triangles   [ 35.1 103.6   0.6] mm   1.040 cm3
+TPU 2 seal3       4516 triangles   [ 35.1 103.6   0.6] mm   1.051 cm3
